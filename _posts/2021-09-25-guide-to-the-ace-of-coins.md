@@ -29,7 +29,7 @@ Sudden material gain can change people overnight, so it’s understandable that 
 
 The Ace of Coins depicts a divine hand extending out from a cloud, offering forth a large and beautiful gold coin marked with a pentacle. Below the hand, you can see a lush and verdant garden full of flowers and life. A path cuts through the garden toward an archway and, off in the distance, a mountain range rises above on the horizon.
 
-![Ace of Coins Tarot Card](https://tarothappy.com/wp-content/uploads/2021/09/ace-of-coins-1024x818.jpg)
+![Ace of Coins Tarot Card](/assets/images/tarot/ace-of-coins.jpg)
 
 Ace of Coins Tarot Card
 

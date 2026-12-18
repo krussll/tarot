@@ -33,7 +33,7 @@ As with all Aces, the Ace of Cups is its suit’s trump card. It represents the 
 
 This extends beyond raw emotion, though. Instead, it speaks of an internal intuition about your current emotional state. The Ace of Cups can also suggest a period of greater creativity and exploration. Make the most of this fortuitous time and see where it takes you.
 
-![Ace Of Cups tarot Card](https://tarothappy.com/wp-content/uploads/2021/09/ace-of-cups-1024x785.jpg)
+![Ace Of Cups tarot Card](/assets/images/tarot/ace-of-cups.jpg)
 
 Ace of Cups Tarot Card
 

@@ -57,8 +57,8 @@ Interpretation: Each card in a tarot deck has a “yes” or a “no” meaning.
 
 The benefit of this is you get a stronger yes or no compared to a single card draw. You may find you often get a mix of “yes or no”, and this is fine. It simply means there is doubt, or things are not yet clear.
 
-![](https://tarothappy.com/wp-content/uploads/2023/04/A4-210x297mm-magazine-with-matte-and-glossy-finish_1-edited.png)
-![](https://tarothappy.com/wp-content/uploads/2023/03/A4-booklet-in-the-hands-of-a-woman_Product-Image-1024x682.png)
+![](/assets/images/tarot/A4-210x297mm-magazine-with-matte-and-glossy-finish_1-edited.png)
+![](/assets/images/tarot/A4-booklet-in-the-hands-of-a-woman_Product-Image.png)
 
 The pack contains an eBook for each of the 78 cards in a tarot pack.
 
@@ -112,4 +112,4 @@ With 78 eBooks covering all tarot pair meanings, this pack is a comprehensive gu
 
 [Get More From Your Readings Today >](http://complete-tarot-combinations-guide/)
 
-![](https://tarothappy.com/wp-content/uploads/2023/04/A4-210x297mm-magazine-with-matte-and-glossy-finish_1-edited.png)
+![](/assets/images/tarot/A4-210x297mm-magazine-with-matte-and-glossy-finish_1-edited.png)

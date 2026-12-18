@@ -33,7 +33,7 @@ As the Ace of its suit, the Ace of Wands represents the pinnacle of Wands, embod
 
 The potential for growth extends throughout your being, guiding you to exciting new roads full of experiences and opportunities you have yet to face. These are more than just physical opportunities, though. The Ace of Wands proposes internal growth towards wisdom.
 
-![Ace Of Wands Tarot Card](https://tarothappy.com/wp-content/uploads/2021/09/ace-of-wands-1024x782.jpg)
+![Ace Of Wands Tarot Card](/assets/images/tarot/ace-of-wands.jpg)
 
 Ace Of Wands Tarot Card
 

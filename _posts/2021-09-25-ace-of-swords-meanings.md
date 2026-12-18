@@ -35,7 +35,7 @@ The Ace of Swords represents the utmost and rawest form of the Suit of Swords. T
 
 With raw intellectual power at your hands, the Ace of Swords makes nearly anything possible. It is a card of triumph and victory. You have marched into battle and overcome all odds to set forth on a new path of success.
 
-![Ace Of Swords Tarot Card](https://tarothappy.com/wp-content/uploads/2021/09/ace-of-swords-1024x733.jpg)
+![Ace Of Swords Tarot Card](/assets/images/tarot/ace-of-swords.jpg)
 
 Ace of Swords Tarot Card
 

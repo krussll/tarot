@@ -1,14 +1,15 @@
 ---
 layout: page
-title: About Me
+title: "About Me"
+permalink: /about-me/
 ---
 
-Hello, fellow wildlife enthusiasts! 
+![](/assets/images/tarot/image-3.jpg)
 
-I'm Reece, your guide to the extraordinary world of American zoos. Like many of you, my fascination with animals began when I was a child, and it has grown into a lifelong passion. I've traveled coast to coast, from the rugged mountains of Washington to the sunny shores of Florida, exploring the incredible diversity of the animal kingdom that our nation's zoos have to offer.
+Hi! My name is Reece and I am a tarot reader. I’ve been reading tarot cards for people for years now, and it is my mission to help them interpret the symbols on their own cards!
 
-In this blog, I'm on a mission to help families, especially those with toddlers and individuals with disabilities, experience the joy and wonder of zoos. I believe that everyone should have the opportunity to connect with nature and learn about our planet's remarkable creatures, regardless of age or ability.
+I love tarot cards. I’ve been reading them for years and it’s amazing to see people find their own personal meanings in the cards. I help people read their own tarot cards so they can understand what is going on in their life and make decisions. Tarot readings are expensive, but anyone can do it themselves!
 
-Here at Zoo Near Me, I share personal experiences and recommendations, highlighting the best zoos in each state. From spotting grizzly bears in Alaska to admiring flamingos in Florida, this blog will also guide you to where you can find some of the most popular and beloved animals.
+Reading my own cards has allowed me to understand myself better, and see what is going on around me in a way that I never had before.
 
-Join me on this exciting journey! With a backpack full of snacks, a heart full of curiosity, and a spirit ready for adventure, let's discover together what makes each state's zoos unique and wonderful. 
+Whilst readings done by highly skilled readers are great, there is nothing like reading your own cards and seeing things that others can’t. This is a gift which I want to pass on to you.

@@ -52,8 +52,8 @@ The Ace of Wands and the 4 of Cups tarot cards together are a reminder that you 
 
 The meaning of the cards will depend on what kind of reading you are doing and the question you asked the deck. This is a guide covering the general meanings of the cards and how they relate to each other.
 
-![](https://tarothappy.com/wp-content/uploads/2023/04/A4-210x297mm-magazine-with-matte-and-glossy-finish_1-edited.png)
-![](https://tarothappy.com/wp-content/uploads/2023/03/A4-booklet-in-the-hands-of-a-woman_Product-Image-1024x682.png)
+![](/assets/images/tarot/A4-210x297mm-magazine-with-matte-and-glossy-finish_1-edited.png)
+![](/assets/images/tarot/A4-booklet-in-the-hands-of-a-woman_Product-Image.png)
 
 The pack contains an eBook for each of the 78 cards in a tarot pack.
 
@@ -112,8 +112,8 @@ The benefit of this is you get a stronger yes or no compared to a single card dr
 
 The “Yes” and “No” meanings can differ from reader to reader. The meanings here are based on what I believe are the generally accepted definitions.
 
-![](https://tarothappy.com/wp-content/uploads/2023/04/A4-210x297mm-magazine-with-matte-and-glossy-finish_1-edited.png)
-![](https://tarothappy.com/wp-content/uploads/2023/03/A4-booklet-in-the-hands-of-a-woman_Product-Image-1024x682.png)
+![](/assets/images/tarot/A4-210x297mm-magazine-with-matte-and-glossy-finish_1-edited.png)
+![](/assets/images/tarot/A4-booklet-in-the-hands-of-a-woman_Product-Image.png)
 
 The pack contains an eBook for each of the 78 cards in a tarot pack.
 
@@ -169,4 +169,4 @@ With 78 eBooks covering all tarot pair meanings, this pack is a comprehensive gu
 
 [Get More From Your Readings Today >](http://complete-tarot-combinations-guide/)
 
-![](https://tarothappy.com/wp-content/uploads/2023/04/A4-210x297mm-magazine-with-matte-and-glossy-finish_1-edited.png)
+![](/assets/images/tarot/A4-210x297mm-magazine-with-matte-and-glossy-finish_1-edited.png)

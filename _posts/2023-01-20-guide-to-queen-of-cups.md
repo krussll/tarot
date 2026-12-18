@@ -166,4 +166,4 @@ With 78 eBooks covering all tarot pair meanings, this pack is a comprehensive gu
 
 [Get More From Your Readings Today >](http://complete-tarot-combinations-guide/)
 
-![](https://tarothappy.com/wp-content/uploads/2023/04/A4-210x297mm-magazine-with-matte-and-glossy-finish_1-edited.png)
+![](/assets/images/tarot/A4-210x297mm-magazine-with-matte-and-glossy-finish_1-edited.png)

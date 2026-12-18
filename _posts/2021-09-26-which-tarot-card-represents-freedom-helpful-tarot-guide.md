@@ -22,7 +22,7 @@ When the Fool’s card is drawn upside down, they need to ask themselves, do the
 
 ## The Judgement Card
 
-![](https://tarothappy.com/wp-content/uploads/2021/09/220px-RWS_Tarot_20_Judgement.jpg)
+![](/assets/images/tarot/220px-RWS_Tarot_20_Judgement.jpg)
 
 The Judgement card can mean several things, including aspects that point straight to freedom and independence. In addition, this card is perfect for yes or no questions that a client may have. It indicates that the client may soon receive sudden and unexpected news, get some unique ideas, discover a new talent they didn’t know they had which offers them more freedom in their life, some good surprises that are on the way, or the happy ending to a scenario they’ve been curious about.
 
@@ -30,7 +30,7 @@ The Judgement card also points to a person who loves and exhibits a lot of freed
 
 ## The Devil Card
 
-![](https://tarothappy.com/wp-content/uploads/2021/09/RWS_Tarot_15_Devil.jpg)
+![](/assets/images/tarot/RWS_Tarot_15_Devil.jpg)
 
 When the Devil card is pulled in reverse (in other words, upside down), it is a sign that the client is ready to go to a higher plane. However, the catch is that they must be willing to detach themselves from whatever is holding them back from experiencing true freedom.
 
@@ -40,7 +40,7 @@ The Devil card usually symbolizes a very independent person who actually desires
 
 ## The Page of Wands Card
 
-![](https://tarothappy.com/wp-content/uploads/2021/09/Wands11.jpg)
+![](/assets/images/tarot/Wands11.jpg)
 
 The Page of Wands card can mean several things for your client. Under the category of Money and Career, it could mean that they enjoy having the freedom to do what they love and what they wish to do with their life. It could also mean that they are very close to discovering something that will lead them to a much more secure future – maybe a better-paying job or starting a new business is in the works? If they allow themselves, they will soon be able to experience all of this and probably much more.
 
@@ -50,7 +50,7 @@ This might create a sense of conflict, but they’ll have to decide for themselv
 
 ## The Eight of Swords Card
 
-![](https://tarothappy.com/wp-content/uploads/2021/09/Swords08.jpg)
+![](/assets/images/tarot/Swords08.jpg)
 
 The Eight of Swords card demonstrates a feeling that is the opposite of freedom. When this card is drawn and it is reversed, it means the client is feeling very limited and feels stuck in a certain situation. They may feel like they’re rushing into a situation, or they’re already there, that takes away their freedom and their choices. In other words, they’re in a situation that makes them feel very limited and virtually powerless.
 
